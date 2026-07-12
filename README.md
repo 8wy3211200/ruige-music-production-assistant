@@ -7,7 +7,7 @@
 需要 Node.js 18 或更高版本。运行一条命令，即可同时安装到 Codex、Claude Code 和 WorkBuddy：
 
 ```bash
-npx --yes github:8wy3211200/ruige-music-production-assistant
+npx ruige-skill
 ```
 
 安装器只维护一份 Skill 真源，并自动桥接到三个 Agent。安装后重启对应 Agent，可使用 `/rg`、`/瑞哥` 或直接提出编曲混音问题。
@@ -15,18 +15,22 @@ npx --yes github:8wy3211200/ruige-music-production-assistant
 只安装到指定 Agent：
 
 ```bash
-npx --yes github:8wy3211200/ruige-music-production-assistant --agent codex
-npx --yes github:8wy3211200/ruige-music-production-assistant --agent claude-code
-npx --yes github:8wy3211200/ruige-music-production-assistant --agent workbuddy
+npx ruige-skill --agent codex
+npx ruige-skill --agent claude-code
+npx ruige-skill --agent workbuddy
 ```
 
 更新：
 
 ```bash
-npx --yes github:8wy3211200/ruige-music-production-assistant update
+npx ruige-skill update
 ```
 
-`ruige-skill` 发布到 npm 后，同一安装器也可直接通过 `npx ruige-skill` 运行。
+如果 npm 暂时无法访问，可以直接从 GitHub 运行同一个安装器：
+
+```bash
+npx --yes github:8wy3211200/ruige-music-production-assistant
+```
 
 ## 边界
 
