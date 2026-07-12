@@ -4,13 +4,29 @@
 
 ## 安装
 
-将整个仓库放入你的 Skill 目录，并保持目录名为 `rg`。例如 Codex：
+需要 Node.js 18 或更高版本。运行一条命令，即可同时安装到 Codex、Claude Code 和 WorkBuddy：
 
 ```bash
-git clone https://github.com/8wy3211200/ruige-music-production-assistant.git ~/.codex/skills/rg
+npx --yes github:8wy3211200/ruige-music-production-assistant
 ```
 
-安装后可使用 `/rg`、`/瑞哥`或直接提出编曲混音问题。
+安装器只维护一份 Skill 真源，并自动桥接到三个 Agent。安装后重启对应 Agent，可使用 `/rg`、`/瑞哥` 或直接提出编曲混音问题。
+
+只安装到指定 Agent：
+
+```bash
+npx --yes github:8wy3211200/ruige-music-production-assistant --agent codex
+npx --yes github:8wy3211200/ruige-music-production-assistant --agent claude-code
+npx --yes github:8wy3211200/ruige-music-production-assistant --agent workbuddy
+```
+
+更新：
+
+```bash
+npx --yes github:8wy3211200/ruige-music-production-assistant update
+```
+
+`ruige-skill` 发布到 npm 后，同一安装器也可直接通过 `npx ruige-skill` 运行。
 
 ## 边界
 
