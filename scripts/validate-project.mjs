@@ -125,7 +125,6 @@ function run(command, args, options = {}) {
 async function validateRuntime() {
   for (const file of [
     "bin/ruige-skill.mjs",
-    "scripts/manage-career-archive.mjs",
     "scripts/manage-prompt-library.mjs",
     "scripts/validate-project.mjs",
   ]) {
